@@ -7,6 +7,7 @@ name = "sentinel-sr-benchmark"
 version = "0.1.0"
 description = "Test whether pretrained Sentinel-2 super-resolution improves tree-canopy mapping"
 readme = "README.md"
+license = "MIT"
 requires-python = ">=3.11"
 dependencies = ["numpy>=1.26", "rasterio>=1.3", "requests>=2.31", "matplotlib>=3.8", "scipy>=1.11", "scikit-learn>=1.4"]
 
