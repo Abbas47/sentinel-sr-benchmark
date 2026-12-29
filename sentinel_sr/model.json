@@ -1,0 +1,18 @@
+{
+  "repo": "tacofoundation/SEN2SR",
+  "revision": "469e9b3a049f9320ba66b3a39b9655dbd31480b3",
+  "model_path": "SEN2SRLite/NonReference_RGBN_x4",
+  "loader_execution": false,
+  "urls": {
+    "model.safetensor": "https://huggingface.co/tacofoundation/SEN2SR/resolve/469e9b3a049f9320ba66b3a39b9655dbd31480b3/SEN2SRLite/NonReference_RGBN_x4/model.safetensor",
+    "hard_constraint.safetensor": "https://huggingface.co/tacofoundation/SEN2SR/resolve/469e9b3a049f9320ba66b3a39b9655dbd31480b3/SEN2SRLite/NonReference_RGBN_x4/hard_constraint.safetensor",
+    "mlm.json": "https://huggingface.co/tacofoundation/SEN2SR/resolve/469e9b3a049f9320ba66b3a39b9655dbd31480b3/SEN2SRLite/NonReference_RGBN_x4/mlm.json",
+    "load.py": "https://huggingface.co/tacofoundation/SEN2SR/resolve/469e9b3a049f9320ba66b3a39b9655dbd31480b3/SEN2SRLite/NonReference_RGBN_x4/load.py"
+  },
+  "sha256": {
+    "model.safetensor": "479aa796d5068d0b1206118ccbca27bd3223df0214db1a9b31a1e18349ed1c7e",
+    "load.py": "4b6c836b1f73078c62c84d4374b2d8daee5345f6239f64e0b6be29432383bac6",
+    "hard_constraint.safetensor": "fbad981519066387c413ead1d6af7ef3e0d2947c34147ba90163fc79ae539239",
+    "mlm.json": "419d562511737b0e465a34983d634944f6e84f97ad9207a86dd94d8e430ca606"
+  }
+}

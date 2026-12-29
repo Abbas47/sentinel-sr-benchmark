@@ -1,0 +1,59 @@
+{
+  "site": {
+    "id": "dc_anacostia",
+    "lon": -76.95,
+    "lat": 38.91,
+    "year": 2017,
+    "mapping": true
+  },
+  "source_scene": "S2B_18SUJ_20170710_0_L2A",
+  "raster_reader_version": 2,
+  "sentinel_date": "2017-07-10T16:01:46.698000Z",
+  "aerial_date": "2017-07-16T00:00:00Z",
+  "temporal_gap_days": 6,
+  "original_valid_fraction": 0.890380859375,
+  "calibration": {
+    "B02": {
+      "scale": 0.0001,
+      "effective_offset": 0.0,
+      "declared_offset": 0,
+      "boa_offset_applied": false
+    },
+    "B03": {
+      "scale": 0.0001,
+      "effective_offset": 0.0,
+      "declared_offset": 0,
+      "boa_offset_applied": false
+    },
+    "B04": {
+      "scale": 0.0001,
+      "effective_offset": 0.0,
+      "declared_offset": 0,
+      "boa_offset_applied": false
+    },
+    "B08": {
+      "scale": 0.0001,
+      "effective_offset": 0.0,
+      "declared_offset": 0,
+      "boa_offset_applied": false
+    }
+  },
+  "minimum_clear_fraction": 0.85,
+  "aerial_source_url": "https://naipeuwest.blob.core.windows.net/naip/v002/md/2017/md_100cm_2017/38076/m_3807601_sw_18_1_20170716.tif",
+  "reference_units": "Uncalibrated NAIP DN intensities",
+  "label_source_url": "https://www.pasda.psu.edu/download/usgs/Chesapeake_Bay_LULC/ChesBay_Land_Use_Land_Cover_2022/dc_lulc_2017_2022-Edition.zip",
+  "label_nominal_year": 2017,
+  "label_timing": "Nominal 2017 product, not an exact per-pixel acquisition date",
+  "model_training_overlap": "Not audited; held-out sites apply only to downstream mapping classifier",
+  "sha256": {
+    "tree-fraction-2p5m.tif": "e906d3d698121cb5055275b33d0e665303ee9795dc88f58baabbabf8dacffcef",
+    "sentinel-item.json": "03f0a62a6cd8f72b571ecf03e0435c8bfc581f3dad070155fe1d98e3b4f1cc1e",
+    "naip-item.json": "2b0f3983942bbe6c679a52e19a5a29ae6d44d6c4da6cff6a84793924752bf298",
+    "original-10m.tif": "bc3a467789b06ec8bf71973d09667e114b2d8c8bc03b21ace19ffe6242a3c8f7",
+    "valid-10m.tif": "900ec6a8eeac0091fad5a0bcc891971673d0e3d0c094172742d8137bf5675cf9",
+    "aerial-dn-2p5m.tif": "9ebde1d60ebb3fd891a8012ce8df13c0a0f6ce6f44bdb96ca4f9c5f22c187456",
+    "original-dn-10m.tif": "d6829c03d31459a1aa1281f823b72dee531f58494dd1fea7d1c5edcb844cf0d2",
+    "scl-10m.tif": "62d259fc693666c97aebbe7397c9b16ea844ff705e5439789146bf3238de320b",
+    "landuse-1m.tif": "6940f6de0539abd725f52d80b0e6e5afc586b5679d9e507f2834ba10df6af2b4"
+  }
+}

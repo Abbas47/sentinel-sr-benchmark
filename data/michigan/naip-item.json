@@ -1,0 +1,146 @@
+{
+  "id": "mi_m_4308335_nw_17_060_20240915",
+  "bbox": [
+    -83.752979,
+    43.435905,
+    -83.684573,
+    43.501596
+  ],
+  "type": "Feature",
+  "links": [
+    {
+      "rel": "collection",
+      "type": "application/json",
+      "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+      "rel": "parent",
+      "type": "application/json",
+      "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+      "rel": "root",
+      "type": "application/json",
+      "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+      "rel": "self",
+      "type": "application/geo+json",
+      "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/mi_m_4308335_nw_17_060_20240915"
+    }
+  ],
+  "assets": {
+    "image": {
+      "href": "https://naipeuwest.blob.core.windows.net/naip/v002/mi/2024/mi_060cm_2024/43083/m_4308335_nw_17_060_20240915.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "roles": [
+        "data"
+      ],
+      "title": "RGBIR COG tile",
+      "eo:bands": [
+        {
+          "name": "Red",
+          "common_name": "red"
+        },
+        {
+          "name": "Green",
+          "common_name": "green"
+        },
+        {
+          "name": "Blue",
+          "common_name": "blue"
+        },
+        {
+          "name": "NIR",
+          "common_name": "nir",
+          "description": "near-infrared"
+        }
+      ]
+    },
+    "thumbnail": {
+      "href": "https://naipeuwest.blob.core.windows.net/naip/v002/mi/2024/mi_060cm_2024/43083/m_4308335_nw_17_060_20240915.200.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "title": "Thumbnail"
+    }
+  },
+  "_msft:ts": "2026-12-23T03:34:16.035879Z",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -83.684573,
+          43.437462
+        ],
+        [
+          -83.687415,
+          43.501596
+        ],
+        [
+          -83.752979,
+          43.500035
+        ],
+        [
+          -83.750068,
+          43.435905
+        ],
+        [
+          -83.684573,
+          43.437462
+        ]
+      ]
+    ]
+  },
+  "_msft:etag": "7132b10a-57fa-4ad7-8581-a10a3baa9c83",
+  "collection": "naip",
+  "properties": {
+    "gsd": 0.6,
+    "datetime": "2024-09-15T16:00:00.000000Z",
+    "naip:year": "2024",
+    "proj:bbox": [
+      277432.8,
+      4812897.0,
+      282739.2,
+      4820027.4
+    ],
+    "proj:code": "EPSG:26917",
+    "providers": [
+      {
+        "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+        "name": "USDA Farm Service Agency",
+        "roles": [
+          "producer",
+          "licensor"
+        ]
+      }
+    ],
+    "naip:state": "mi",
+    "proj:shape": [
+      11884,
+      8844
+    ],
+    "proj:centroid": {
+      "lat": 43.46876,
+      "lon": -83.71876
+    },
+    "proj:transform": [
+      0.6,
+      0.0,
+      277432.8,
+      0.0,
+      -0.6,
+      4820027.4,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0"
+}

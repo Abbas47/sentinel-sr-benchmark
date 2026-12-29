@@ -1,0 +1,6 @@
+site,longitude,latitude,sentinel_scene,sentinel_date,aerial_date,gap_days,original_clear_fraction,mapping
+michigan,-83.74,43.45,S2A_16TGP_20240915_0_L2A,2024-09-15,2024-09-15,0,1.0,False
+dc_rock_creek,-77.05,38.95,S2B_18SUJ_20170730_0_L2A,2017-07-30,2017-07-25,5,0.997802734375,True
+dc_anacostia,-76.95,38.91,S2B_18SUJ_20170710_0_L2A,2017-07-10,2017-07-16,6,0.890380859375,True
+dc_northeast,-77.02,38.97,S2B_18SUJ_20170730_0_L2A,2017-07-30,2017-07-25,5,0.97216796875,True
+dc_southeast,-76.98,38.86,S2B_18SUJ_20170730_0_L2A,2017-07-30,2017-07-16,14,0.978515625,True

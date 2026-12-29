@@ -1,0 +1,63 @@
+{
+  "site": {
+    "id": "dc_southeast",
+    "lon": -76.98,
+    "lat": 38.86,
+    "year": 2017,
+    "mapping": true
+  },
+  "source_scene": "S2B_18SUJ_20170730_0_L2A",
+  "raster_reader_version": 2,
+  "sentinel_date": "2017-07-30T16:00:22.719000Z",
+  "aerial_date": "2017-07-16T00:00:00Z",
+  "temporal_gap_days": 14,
+  "original_valid_fraction": 0.978515625,
+  "calibration": {
+    "B02": {
+      "scale": 0.0001,
+      "effective_offset": 0.0,
+      "declared_offset": 0,
+      "boa_offset_applied": false
+    },
+    "B03": {
+      "scale": 0.0001,
+      "effective_offset": 0.0,
+      "declared_offset": 0,
+      "boa_offset_applied": false
+    },
+    "B04": {
+      "scale": 0.0001,
+      "effective_offset": 0.0,
+      "declared_offset": 0,
+      "boa_offset_applied": false
+    },
+    "B08": {
+      "scale": 0.0001,
+      "effective_offset": 0.0,
+      "declared_offset": 0,
+      "boa_offset_applied": false
+    }
+  },
+  "minimum_clear_fraction": 0.85,
+  "aerial_source_url": "https://naipeuwest.blob.core.windows.net/naip/v002/md/2017/md_100cm_2017/38076/m_3807609_nw_18_1_20170716.tif",
+  "reference_units": "Uncalibrated NAIP DN intensities",
+  "aerial_source_urls": [
+    "https://naipeuwest.blob.core.windows.net/naip/v002/md/2017/md_100cm_2017/38076/m_3807609_nw_18_1_20170716.tif"
+  ],
+  "label_source_url": "https://www.pasda.psu.edu/download/usgs/Chesapeake_Bay_LULC/ChesBay_Land_Use_Land_Cover_2022/dc_lulc_2017_2022-Edition.zip",
+  "label_nominal_year": 2017,
+  "label_timing": "Nominal 2017 product, not an exact per-pixel acquisition date",
+  "model_training_overlap": "Not audited; held-out sites apply only to downstream mapping classifier",
+  "sha256": {
+    "tree-fraction-2p5m.tif": "85cd2989ec176bc1d36ddb128b9b33a1d258189afeb1798623cfa145bc583fd2",
+    "naip-mosaic-items.json": "f970386dff8f9395bc1be47c67f78595ca4e8508ab8530308a1615b8bc81de52",
+    "sentinel-item.json": "830f58b8bcbacc85b0f4de553a695401d6fb98d5bc3663b245abc33655c10a7c",
+    "naip-item.json": "a4c222a853c26e347d70e55bd377d84c892d0627acc654b9126718841b4c272b",
+    "original-10m.tif": "9e7c3f0ac7a0aa7da332cccec28daf584a10cd92ef180067deb0340f111bda6d",
+    "valid-10m.tif": "2b5960623ab889f63bd901b03128d07e17f09b35895da7afaa878a3b6ab2e89c",
+    "aerial-dn-2p5m.tif": "27d170817b903a7354e0f1628143e91fe1f4ad21330be00be47915be10a25507",
+    "original-dn-10m.tif": "9085df06a09285445c3abfe1844c563d2ba6d0c43d87d98ce2a6d73b32d97ac3",
+    "scl-10m.tif": "32afdc92b84bd734ea4585df701f1eaed7344afceffd337ac8d76ce733895283",
+    "landuse-1m.tif": "0e07736d9087503440f852ca2c02cd50908ee34d02249413431500c7abcb5252"
+  }
+}

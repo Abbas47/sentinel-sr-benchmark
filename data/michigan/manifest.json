@@ -1,0 +1,56 @@
+{
+  "site": {
+    "id": "michigan",
+    "lon": -83.74,
+    "lat": 43.45,
+    "year": 2024,
+    "mapping": false
+  },
+  "source_scene": "S2A_16TGP_20240915_0_L2A",
+  "sentinel_date": "2024-09-15T16:31:22.337000Z",
+  "aerial_date": "2024-09-15T16:00:00.000000Z",
+  "temporal_gap_days": 0,
+  "original_valid_fraction": 1.0,
+  "calibration": {
+    "B02": {
+      "scale": 0.0001,
+      "effective_offset": 0.0,
+      "declared_offset": -0.1,
+      "boa_offset_applied": true
+    },
+    "B03": {
+      "scale": 0.0001,
+      "effective_offset": 0.0,
+      "declared_offset": -0.1,
+      "boa_offset_applied": true
+    },
+    "B04": {
+      "scale": 0.0001,
+      "effective_offset": 0.0,
+      "declared_offset": -0.1,
+      "boa_offset_applied": true
+    },
+    "B08": {
+      "scale": 0.0001,
+      "effective_offset": 0.0,
+      "declared_offset": -0.1,
+      "boa_offset_applied": true
+    }
+  },
+  "aerial_source_url": "https://naipeuwest.blob.core.windows.net/naip/v002/mi/2024/mi_060cm_2024/43083/m_4308335_nw_17_060_20240915.tif",
+  "reference_units": "Uncalibrated NAIP DN intensities",
+  "label_source_url": null,
+  "label_nominal_year": null,
+  "label_timing": null,
+  "model_training_overlap": "Not audited; held-out sites apply only to downstream mapping classifier",
+  "sha256": {
+    "sentinel-item.json": "5af39a9483afbf3545861bcdd5de47b552049d489abda83d0255ef1fccf7cecf",
+    "naip-item.json": "438565a6becd2c591bbbe5577cc89e714d806be49b12cfdd7da924c6b64e900c",
+    "original-10m.tif": "4bea06e49ac5c4df3b7f2fa0af6690788773a757400698dca8a53b9fd73c341c",
+    "valid-10m.tif": "3de6165465bc4a0746ef8e1c180592545cf20d6bf898a69368c3e36d4e53c217",
+    "aerial-dn-2p5m.tif": "9ac0ad9444b5de97fb6d47510178c271421295ba7cc72175fdb7cc906fcabf04",
+    "original-dn-10m.tif": "67666631491ea3eadbda4e8ba87c95b003097daa227fdff290bd306bb6e35007",
+    "scl-10m.tif": "ffd7aa2db7105dc21430a792f05c65a4f0de19fd6343dbc03f22b95f12dde6a2"
+  },
+  "raster_reader_version": 2
+}

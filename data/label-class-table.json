@@ -1,0 +1,499 @@
+{
+  "source_url": "https://www.pasda.psu.edu/download/usgs/Chesapeake_Bay_LULC/ChesBay_Land_Use_Land_Cover_2022/dc_lulc_2017_2022-Edition.zip",
+  "features": [
+    {
+      "attributes": {
+        "Value": 11,
+        "Count": "1.71571830000e+07",
+        "Acres": "4.23962850210e+03",
+        "Code": "1100",
+        "GenLandUse": "Water",
+        "LandUse": "Estuarine/Marine",
+        "Red": "0",
+        "Green": "92",
+        "Blue": "230"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 12,
+        "Count": "5.60293000000e+05",
+        "Acres": "1.38451293101e+02",
+        "Code": "1210",
+        "GenLandUse": "Water",
+        "LandUse": "Lakes and Reservoirs",
+        "Red": "0",
+        "Green": "92",
+        "Blue": "230"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 13,
+        "Count": "3.48570000000e+04",
+        "Acres": "8.61334466722e+00",
+        "Code": "1220",
+        "GenLandUse": "Water",
+        "LandUse": "Riverine Ponds",
+        "Red": "0",
+        "Green": "92",
+        "Blue": "230"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 14,
+        "Count": "4.73490000000e+04",
+        "Acres": "1.17001823636e+01",
+        "Code": "1230",
+        "GenLandUse": "Water",
+        "LandUse": "Terrene Ponds",
+        "Red": "0",
+        "Green": "92",
+        "Blue": "230"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 15,
+        "Count": "5.18980000000e+04",
+        "Acres": "1.28242637502e+01",
+        "Code": "1300",
+        "GenLandUse": "Water",
+        "LandUse": "Lotic Water (fresh)",
+        "Red": "0",
+        "Green": "92",
+        "Blue": "230"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 21,
+        "Count": "2.08892960000e+07",
+        "Acres": "5.16185289335e+03",
+        "Code": "2110",
+        "GenLandUse": "Impervious Roads",
+        "LandUse": "Roads",
+        "Red": "0",
+        "Green": "0",
+        "Blue": "0"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 22,
+        "Count": "2.51433010000e+07",
+        "Acres": "6.21303949235e+03",
+        "Code": "2120",
+        "GenLandUse": "Impervious Structures",
+        "LandUse": "Structures",
+        "Red": "235",
+        "Green": "6",
+        "Blue": "2"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 23,
+        "Count": "2.57504330000e+07",
+        "Acres": "6.36306494418e+03",
+        "Code": "2130",
+        "GenLandUse": "Impervious, Other",
+        "LandUse": "Other Impervious",
+        "Red": "89",
+        "Green": "89",
+        "Blue": "89"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 24,
+        "Count": "4.67891200000e+06",
+        "Acres": "1.15618331249e+03",
+        "Code": "2141",
+        "GenLandUse": "Tree Canopy over Impervious",
+        "LandUse": "Tree Canopy Over Roads",
+        "Red": "138",
+        "Green": "138",
+        "Blue": "136"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 25,
+        "Count": "9.69338000000e+05",
+        "Acres": "2.39528424507e+02",
+        "Code": "2142",
+        "GenLandUse": "Tree Canopy over Impervious",
+        "LandUse": "Tree Canopy Over Structures",
+        "Red": "138",
+        "Green": "138",
+        "Blue": "136"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 26,
+        "Count": "4.60324300000e+06",
+        "Acres": "1.13748511191e+03",
+        "Code": "2143",
+        "GenLandUse": "Tree Canopy over Impervious",
+        "LandUse": "Tree Canopy Over Other Impervious",
+        "Red": "138",
+        "Green": "138",
+        "Blue": "136"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 27,
+        "Count": "2.20642590000e+07",
+        "Acres": "5.45219231701e+03",
+        "Code": "2240",
+        "GenLandUse": "Tree Canopy over Turf Grass",
+        "LandUse": "Tree Canopy Over Turf Grass",
+        "Red": "115",
+        "Green": "115",
+        "Blue": "0"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 28,
+        "Count": "1.93084620000e+07",
+        "Acres": "4.77122065008e+03",
+        "Code": "2210",
+        "GenLandUse": "Turf Grass",
+        "LandUse": "Turf Grass",
+        "Red": "233",
+        "Green": "255",
+        "Blue": "190"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 29,
+        "Count": "8.06074000000e+05",
+        "Acres": "1.99185047172e+02",
+        "Code": "2220",
+        "GenLandUse": "Pervious Developed, Other",
+        "LandUse": "Transitional Barren",
+        "Red": "255",
+        "Green": "255",
+        "Blue": "115"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 41,
+        "Count": "1.76116730000e+07",
+        "Acres": "4.35193532764e+03",
+        "Code": "3100",
+        "GenLandUse": "Forest",
+        "LandUse": "Forest",
+        "Red": "38",
+        "Green": "115",
+        "Blue": "0"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 42,
+        "Count": "4.79743100000e+06",
+        "Acres": "1.18546996931e+03",
+        "Code": "3200",
+        "GenLandUse": "Tree Canopy, Other",
+        "LandUse": "Other Tree Canopy",
+        "Red": "56",
+        "Green": "168",
+        "Blue": "0"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 51,
+        "Count": "1.27585000000e+05",
+        "Acres": "3.15269122233e+01",
+        "Code": "2231",
+        "GenLandUse": "Pervious Developed, Other",
+        "LandUse": "Suspended Succession Barren",
+        "Red": "255",
+        "Green": "255",
+        "Blue": "115"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 52,
+        "Count": "8.85858600000e+06",
+        "Acres": "2.18900233761e+03",
+        "Code": "2232",
+        "GenLandUse": "Pervious Developed, Other",
+        "LandUse": "Suspended Succession Herbaceous",
+        "Red": "255",
+        "Green": "255",
+        "Blue": "115"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 53,
+        "Count": "8.68600000000e+03",
+        "Acres": "2.14635544595e+00",
+        "Code": "2233",
+        "GenLandUse": "Pervious Developed, Other",
+        "LandUse": "Suspended Succession Scrub/Shrub",
+        "Red": "255",
+        "Green": "255",
+        "Blue": "115"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 54,
+        "Count": "4.07000000000e+02",
+        "Acres": "1.00571801347e-01",
+        "Code": "3410",
+        "GenLandUse": "Natural Succession",
+        "LandUse": "Natural Succession Barren",
+        "Red": "170",
+        "Green": "255",
+        "Blue": "0"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 55,
+        "Count": "2.69181700000e+06",
+        "Acres": "6.65161878592e+02",
+        "Code": "3420",
+        "GenLandUse": "Natural Succession",
+        "LandUse": "Natural Succession Herbaceous",
+        "Red": "170",
+        "Green": "255",
+        "Blue": "0"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 56,
+        "Count": "1.07933000000e+05",
+        "Acres": "2.66708015597e+01",
+        "Code": "3430",
+        "GenLandUse": "Natural Succession",
+        "LandUse": "Natural Succession Scrub/Shrub",
+        "Red": "170",
+        "Green": "255",
+        "Blue": "0"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 62,
+        "Count": "1.08380000000e+04",
+        "Acres": "2.67812575676e+00",
+        "Code": "5202",
+        "GenLandUse": "Wetlands, Riverine Non-forested",
+        "LandUse": "Riverine Wetlands Herbaceous",
+        "Red": "77",
+        "Green": "209",
+        "Blue": "148"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 63,
+        "Count": "1.51000000000e+02",
+        "Acres": "3.73128796153e-02",
+        "Code": "5203",
+        "GenLandUse": "Wetlands, Riverine Non-forested",
+        "LandUse": "Riverine Wetlands Scrub/Shrub",
+        "Red": "77",
+        "Green": "209",
+        "Blue": "148"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 64,
+        "Count": "3.36000000000e+03",
+        "Acres": "8.30273347731e-01",
+        "Code": "5204",
+        "GenLandUse": "Tree Canopy, Other",
+        "LandUse": "Riverine Wetlands Tree Canopy",
+        "Red": "56",
+        "Green": "168",
+        "Blue": "0"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 65,
+        "Count": "1.52256000000e+05",
+        "Acres": "3.76232437001e+01",
+        "Code": "5205",
+        "GenLandUse": "Forest",
+        "LandUse": "Riverine Wetlands Forest",
+        "Red": "38",
+        "Green": "115",
+        "Blue": "0"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 72,
+        "Count": "3.87000000000e+02",
+        "Acres": "9.56296980869e-02",
+        "Code": "5302",
+        "GenLandUse": "Wetlands, Terrene Non-forested",
+        "LandUse": "Terrene Wetlands Herbaceous",
+        "Red": "186",
+        "Green": "245",
+        "Blue": "217"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 73,
+        "Count": "3.00000000000e+00",
+        "Acres": "7.41315489046e-04",
+        "Code": "5303",
+        "GenLandUse": "Wetlands, Terrene Non-forested",
+        "LandUse": "Terrene Wetlands Scrub/Shrub",
+        "Red": "186",
+        "Green": "245",
+        "Blue": "217"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 74,
+        "Count": "3.60000000000e+01",
+        "Acres": "8.89578586855e-03",
+        "Code": "5304",
+        "GenLandUse": "Tree Canopy, Other",
+        "LandUse": "Terrene Wetlands Tree Canopy",
+        "Red": "56",
+        "Green": "168",
+        "Blue": "0"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 75,
+        "Count": "1.38760000000e+04",
+        "Acres": "3.42883124200e+00",
+        "Code": "5305",
+        "GenLandUse": "Forest",
+        "LandUse": "Terrene Wetlands Forest",
+        "Red": "38",
+        "Green": "115",
+        "Blue": "0"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 83,
+        "Count": "4.20000000000e+01",
+        "Acres": "1.03784168466e-02",
+        "Code": "4121",
+        "GenLandUse": "Pasture/Hay",
+        "LandUse": "Pasture/Hay Barren",
+        "Red": "255",
+        "Green": "211",
+        "Blue": "127"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 84,
+        "Count": "4.62950000000e+04",
+        "Acres": "1.14397335218e+01",
+        "Code": "4122",
+        "GenLandUse": "Pasture/Hay",
+        "LandUse": "Pasture/Hay Herbaceous",
+        "Red": "255",
+        "Green": "211",
+        "Blue": "127"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 85,
+        "Count": "6.20000000000e+01",
+        "Acres": "1.53205201069e-02",
+        "Code": "4123",
+        "GenLandUse": "Pasture/Hay",
+        "LandUse": "Pasture/Hay Scrub/Shrub",
+        "Red": "255",
+        "Green": "211",
+        "Blue": "127"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 91,
+        "Count": "1.34200000000e+03",
+        "Acres": "3.31615128767e-01",
+        "Code": "5101",
+        "GenLandUse": "Wetlands, Tidal Non-forested",
+        "LandUse": "Tidal Wetlands Barren",
+        "Red": "0",
+        "Green": "168",
+        "Blue": "132"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 92,
+        "Count": "1.23915000000e+05",
+        "Acres": "3.06200362750e+01",
+        "Code": "5102",
+        "GenLandUse": "Wetlands, Tidal Non-forested",
+        "LandUse": "Tidal Wetlands Herbaceous",
+        "Red": "0",
+        "Green": "168",
+        "Blue": "132"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 93,
+        "Count": "2.20040000000e+04",
+        "Acres": "5.43730200699e+00",
+        "Code": "5103",
+        "GenLandUse": "Wetlands, Tidal Non-forested",
+        "LandUse": "Tidal Wetlands Scrub/Shrub",
+        "Red": "0",
+        "Green": "168",
+        "Blue": "132"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 94,
+        "Count": "6.84700000000e+04",
+        "Acres": "1.69192905117e+01",
+        "Code": "5104",
+        "GenLandUse": "Tree Canopy, Other",
+        "LandUse": "Tidal Wetlands Tree Canopy",
+        "Red": "56",
+        "Green": "168",
+        "Blue": "0"
+      }
+    },
+    {
+      "attributes": {
+        "Value": 95,
+        "Count": "3.15482000000e+05",
+        "Acres": "7.79572310384e+01",
+        "Code": "5105",
+        "GenLandUse": "Forest",
+        "LandUse": "Tidal Wetlands Forest",
+        "Red": "38",
+        "Green": "115",
+        "Blue": "0"
+      }
+    }
+  ]
+}

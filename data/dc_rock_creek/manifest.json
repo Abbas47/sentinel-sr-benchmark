@@ -1,0 +1,58 @@
+{
+  "site": {
+    "id": "dc_rock_creek",
+    "lon": -77.05,
+    "lat": 38.95,
+    "year": 2017,
+    "mapping": true
+  },
+  "source_scene": "S2B_18SUJ_20170730_0_L2A",
+  "sentinel_date": "2017-07-30T16:00:22.719000Z",
+  "aerial_date": "2017-07-25T00:00:00Z",
+  "temporal_gap_days": 5,
+  "original_valid_fraction": 0.997802734375,
+  "calibration": {
+    "B02": {
+      "scale": 0.0001,
+      "effective_offset": 0.0,
+      "declared_offset": 0,
+      "boa_offset_applied": false
+    },
+    "B03": {
+      "scale": 0.0001,
+      "effective_offset": 0.0,
+      "declared_offset": 0,
+      "boa_offset_applied": false
+    },
+    "B04": {
+      "scale": 0.0001,
+      "effective_offset": 0.0,
+      "declared_offset": 0,
+      "boa_offset_applied": false
+    },
+    "B08": {
+      "scale": 0.0001,
+      "effective_offset": 0.0,
+      "declared_offset": 0,
+      "boa_offset_applied": false
+    }
+  },
+  "aerial_source_url": "https://naipeuwest.blob.core.windows.net/naip/v002/md/2017/md_100cm_2017/38077/m_3807708_ne_18_1_20170725.tif",
+  "reference_units": "Uncalibrated NAIP DN intensities",
+  "label_source_url": "https://www.pasda.psu.edu/download/usgs/Chesapeake_Bay_LULC/ChesBay_Land_Use_Land_Cover_2022/dc_lulc_2017_2022-Edition.zip",
+  "label_nominal_year": 2017,
+  "label_timing": "Nominal 2017 product, not an exact per-pixel acquisition date",
+  "model_training_overlap": "Not audited; held-out sites apply only to downstream mapping classifier",
+  "sha256": {
+    "tree-fraction-2p5m.tif": "ee8124a45b3d758c56599dfea8c37296252cf1a5714e5a024b4004a9ef66981e",
+    "sentinel-item.json": "830f58b8bcbacc85b0f4de553a695401d6fb98d5bc3663b245abc33655c10a7c",
+    "naip-item.json": "de1ba0eed747a13481d30b6b413d7951d8a7fa790515af60023e029bdb17e7f3",
+    "original-10m.tif": "d4baad8835f20233e993b0625de021d6d1247d0d62d58643e2cf9b2d75792529",
+    "valid-10m.tif": "88e7b0975d07f65942053069859b462073bbb11d2525ffe78e9eeb6582419315",
+    "aerial-dn-2p5m.tif": "1f16d132a03b843abf5c9f0dfa3e14e6695294dbb1cbb1ad1ee78e1696377ece",
+    "original-dn-10m.tif": "3e30a44f5a8180b6dfc66746e3d59d4cdca6e208c85d36842f75068e66941689",
+    "scl-10m.tif": "e9b8d94dcc13fe70ec52b33ae23209309560efc95050744d6506ace37a8535d4",
+    "landuse-1m.tif": "845e183429a90529ea9542943adb5701cf9c3b36e5b3d65695057364eb154082"
+  },
+  "raster_reader_version": 2
+}

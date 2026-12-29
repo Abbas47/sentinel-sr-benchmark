@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentinel-sr-benchmark"
+version = "0.1.0"
+description = "Test whether pretrained Sentinel-2 super-resolution improves tree-canopy mapping"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "rasterio>=1.3", "requests>=2.31", "matplotlib>=3.8", "scipy>=1.11", "scikit-learn>=1.4"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+model = ["torch>=2.1", "sen2sr==0.8.5", "safetensors>=0.4"]
+
+[project.scripts]
+sentinel-sr = "sentinel_sr.experiment:main"
+
+[tool.setuptools]
+packages = ["sentinel_sr"]
+
+[tool.setuptools.package-data]
+sentinel_sr = ["model.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

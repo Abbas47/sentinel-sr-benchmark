@@ -1,0 +1,163 @@
+{
+  "id": "md_m_3807601_sw_18_1_20170716_20170907",
+  "bbox": [
+    -77.005438,
+    38.871081,
+    -76.932133,
+    38.941417
+  ],
+  "type": "Feature",
+  "links": [
+    {
+      "rel": "collection",
+      "type": "application/json",
+      "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+      "rel": "parent",
+      "type": "application/json",
+      "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+      "rel": "root",
+      "type": "application/json",
+      "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+      "rel": "self",
+      "type": "application/geo+json",
+      "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/md_m_3807601_sw_18_1_20170716_20170907"
+    },
+    {
+      "rel": "preview",
+      "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=md_m_3807601_sw_18_1_20170716_20170907",
+      "type": "text/html",
+      "title": "Map of item"
+    }
+  ],
+  "assets": {
+    "image": {
+      "href": "https://naipeuwest.blob.core.windows.net/naip/v002/md/2017/md_100cm_2017/38076/m_3807601_sw_18_1_20170716.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "roles": [
+        "data"
+      ],
+      "title": "RGBIR COG tile",
+      "eo:bands": [
+        {
+          "name": "Red",
+          "common_name": "red"
+        },
+        {
+          "name": "Green",
+          "common_name": "green"
+        },
+        {
+          "name": "Blue",
+          "common_name": "blue"
+        },
+        {
+          "name": "NIR",
+          "common_name": "nir",
+          "description": "near-infrared"
+        }
+      ]
+    },
+    "metadata": {
+      "href": "https://naipeuwest.blob.core.windows.net/naip/v002/md/2017/md_fgdc_2017/38076/m_3807601_sw_18_1_20170716.txt",
+      "type": "text/plain",
+      "roles": [
+        "metadata"
+      ],
+      "title": "FGDC Metdata"
+    },
+    "tilejson": {
+      "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=md_m_3807601_sw_18_1_20170716_20170907&assets=image&asset_bidx=image%7C1%2C2%2C3",
+      "type": "application/json",
+      "roles": [
+        "tiles"
+      ],
+      "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+      "href": "https://naipeuwest.blob.core.windows.net/naip/v002/md/2017/md_100cm_2017/38076/m_3807601_sw_18_1_20170716.200.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "title": "Thumbnail"
+    },
+    "rendered_preview": {
+      "rel": "preview",
+      "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=md_m_3807601_sw_18_1_20170716_20170907&assets=image&asset_bidx=image%7C1%2C2%2C3",
+      "type": "image/png",
+      "roles": [
+        "overview"
+      ],
+      "title": "Rendered preview"
+    }
+  },
+  "_msft:ts": "2026-10-17T14:29:43.987979Z",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -76.932133,
+          38.872284
+        ],
+        [
+          -76.934009,
+          38.941417
+        ],
+        [
+          -77.005438,
+          38.940211
+        ],
+        [
+          -77.003494,
+          38.871081
+        ],
+        [
+          -76.932133,
+          38.872284
+        ]
+      ]
+    ]
+  },
+  "_msft:etag": "fb3cfc47-682a-4613-bab2-bd56da7a6f97",
+  "collection": "naip",
+  "properties": {
+    "gsd": 1.0,
+    "datetime": "2017-07-16T00:00:00Z",
+    "naip:year": 2017,
+    "proj:bbox": [
+      326192.0,
+      4304378.0,
+      332386.0,
+      4312054.0
+    ],
+    "proj:epsg": 26918,
+    "naip:state": "md",
+    "proj:shape": [
+      7676,
+      6194
+    ],
+    "proj:transform": [
+      1.0,
+      0.0,
+      326192.0,
+      0.0,
+      -1.0,
+      4312054.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0"
+}

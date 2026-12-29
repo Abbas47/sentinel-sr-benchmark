@@ -1,0 +1,165 @@
+[
+  {
+    "id": "md_m_3807708_ne_18_1_20170725_20170907",
+    "bbox": [
+      -77.068035,
+      38.933514,
+      -76.994533,
+      39.003995
+    ],
+    "type": "Feature",
+    "links": [
+      {
+        "rel": "collection",
+        "type": "application/json",
+        "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+      },
+      {
+        "rel": "parent",
+        "type": "application/json",
+        "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+      },
+      {
+        "rel": "root",
+        "type": "application/json",
+        "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+      },
+      {
+        "rel": "self",
+        "type": "application/geo+json",
+        "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/md_m_3807708_ne_18_1_20170725_20170907"
+      },
+      {
+        "rel": "preview",
+        "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=md_m_3807708_ne_18_1_20170725_20170907",
+        "type": "text/html",
+        "title": "Map of item"
+      }
+    ],
+    "assets": {
+      "image": {
+        "href": "https://naipeuwest.blob.core.windows.net/naip/v002/md/2017/md_100cm_2017/38077/m_3807708_ne_18_1_20170725.tif",
+        "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+        "roles": [
+          "data"
+        ],
+        "title": "RGBIR COG tile",
+        "eo:bands": [
+          {
+            "name": "Red",
+            "common_name": "red"
+          },
+          {
+            "name": "Green",
+            "common_name": "green"
+          },
+          {
+            "name": "Blue",
+            "common_name": "blue"
+          },
+          {
+            "name": "NIR",
+            "common_name": "nir",
+            "description": "near-infrared"
+          }
+        ]
+      },
+      "metadata": {
+        "href": "https://naipeuwest.blob.core.windows.net/naip/v002/md/2017/md_fgdc_2017/38077/m_3807708_ne_18_1_20170725.txt",
+        "type": "text/plain",
+        "roles": [
+          "metadata"
+        ],
+        "title": "FGDC Metdata"
+      },
+      "tilejson": {
+        "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=md_m_3807708_ne_18_1_20170725_20170907&assets=image&asset_bidx=image%7C1%2C2%2C3",
+        "type": "application/json",
+        "roles": [
+          "tiles"
+        ],
+        "title": "TileJSON with default rendering"
+      },
+      "thumbnail": {
+        "href": "https://naipeuwest.blob.core.windows.net/naip/v002/md/2017/md_100cm_2017/38077/m_3807708_ne_18_1_20170725.200.jpg",
+        "type": "image/jpeg",
+        "roles": [
+          "thumbnail"
+        ],
+        "title": "Thumbnail"
+      },
+      "rendered_preview": {
+        "rel": "preview",
+        "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=md_m_3807708_ne_18_1_20170725_20170907&assets=image&asset_bidx=image%7C1%2C2%2C3",
+        "type": "image/png",
+        "roles": [
+          "overview"
+        ],
+        "title": "Rendered preview"
+      }
+    },
+    "_msft:ts": "2026-10-17T16:08:49.925589Z",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.994533,
+            38.934758
+          ],
+          [
+            -76.996476,
+            39.003995
+          ],
+          [
+            -77.068035,
+            39.002748
+          ],
+          [
+            -77.066022,
+            38.933514
+          ],
+          [
+            -76.994533,
+            38.934758
+          ]
+        ]
+      ]
+    },
+    "_msft:etag": "a0b04c65-5471-494e-8f3f-d8822b6abbce",
+    "collection": "naip",
+    "properties": {
+      "gsd": 1.0,
+      "datetime": "2017-07-25T00:00:00Z",
+      "naip:year": 2017,
+      "proj:bbox": [
+        320924.0,
+        4311428.0,
+        327124.0,
+        4319116.0
+      ],
+      "proj:epsg": 26918,
+      "naip:state": "md",
+      "proj:shape": [
+        7688,
+        6200
+      ],
+      "proj:transform": [
+        1.0,
+        0.0,
+        320924.0,
+        0.0,
+        -1.0,
+        4319116.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "stac_extensions": [
+      "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+      "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+    ],
+    "stac_version": "1.0.0"
+  }
+]
