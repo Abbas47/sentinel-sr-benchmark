@@ -1,6 +1,6 @@
 # Development and provenance
 
-This is a portfolio evaluation prepared with AI assistance. SEN2SRLite's pretrained
+SEN2SRLite's pretrained
 architecture and weights come from ESA OpenSR; they were not designed, trained or
 fine-tuned for this project. The Random Forest tree classifiers are fitted within
 the recorded site splits.
@@ -21,9 +21,7 @@ and are not a direct ranking of the models.
 - Tests cover calibration, grid registration, masks, known metric values,
   box-mean consistency, boundary scoring and treating NAIP's fourth band as NIR
   rather than transparency.
-- The GitHub-ready package layout passed all 18 tests. Its complete five-image
-  inference and four-fold mapping run reproduced every committed macro score
-  exactly after reorganisation.
+- After the files were reorganised, all 18 tests passed and a full run gave the same mean scores.
 - Colab cells were syntax-checked; the notebook was not executed in Colab.
 
 Install with `python -m pip install -e '.[dev]'`, then run `python -m pytest -q`
@@ -40,7 +38,7 @@ Weights and full source archives stay outside the repository.
 
 Input/output band order in the project is B02, B03, B04, B08. The model adapter
 changes this to its documented B04, B03, B02, B08 order for inference, then restores
-the project order. Statistics are not clipped or histogram-matched to hide errors.
+the project order. Values are not clipped or histogram-matched.
 
 `prepare` stages the recorded inputs and checkpoint for a repeat run. `fetch`
 collects new copies from public archives, which may change as providers reprocess

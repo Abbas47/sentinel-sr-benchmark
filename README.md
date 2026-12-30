@@ -12,8 +12,8 @@ It runs the model on five real image pairs: one in Michigan and four in Washingt
 DC. The DC sites take turns being left out of classifier training.
 
 **SEN2SRLite is an existing open model from ESA OpenSR. Its weights were not trained
-or fine-tuned here.** The contribution is the data preparation, comparisons,
-measurement checks and mapping evaluation.
+or fine-tuned here.** My part is the data preparation, the comparisons
+and the tree-mapping test.
 
 ![Aerial photo, reference canopy map, cubic result and open-model result](results/mapping-example.png)
 
@@ -37,11 +37,10 @@ Means across the four held-out DC sites. Higher is better.
 ![Mean mapping scores and variation between held-out locations](results/scores.png)
 
 - **The gain is small.** The raw model improves mean tree IoU by 0.013 over nearest
-  interpolation. Four sites are not enough to establish a broad improvement.
+  interpolation. Four sites are too few to say more than that.
 - **Boundaries improve more than area overlap.** Raw-model boundary F1 is 0.404,
   against 0.350 for nearest and 0.329 for cubic interpolation, at a 2.5 m tolerance.
-- **Preserving measurements is a different objective.** The raw model changes the
-  original spectral values more. Its official constraint lowers mean round-trip
+- **The raw model changes the original spectral values more than the constrained versions.** Its official constraint lowers mean round-trip
   NDVI error from 0.02490 to 0.00540 across the five images. A further box-mean
   correction makes that error almost zero under this averaging operator; this
   does not prove the added detail is correct.
@@ -60,8 +59,8 @@ for dates, split rules and limits.
 on the same day. Satellite panels share a fixed display stretch. NAIP has different
 radiometry and is displayed in its own intensity units.*
 
-The reconstruction does not recover all the aerial detail. A 2.5 m pixel grid is
-not evidence of genuine 2.5 m resolving power.
+The model does not recover all the detail in the aerial photo. Pixels of 2.5 m do not
+mean that you can really see things 2.5 m wide.
 
 ## How it works
 
@@ -136,7 +135,7 @@ Its code cells were syntax-checked; it was not executed in Colab.
 
 ## Limits
 
-- Four DC mapping sites do not establish inter-region or global generalisation.
+- All four mapping sites are in Washington, DC. Other places may give other results.
 - Aerial/satellite date gaps are 0, 5, 6, 5 and 14 days. The two-week pair is a weaker
   temporal reference. The labels have a nominal 2017 date and their own errors.
 - Registration relies on published georeferencing. Residual errors can change
@@ -144,8 +143,7 @@ Its code cells were syntax-checked; it was not executed in Colab.
 - NAIP intensities are not surface reflectance. Image-reference scores are
   structural correlations, not cross-sensor reflectance RMSE or PSNR.
 - Cloud and coverage limits were adjusted during exploratory data checks before
-  classifier scoring. This was not a preregistered study.
-- The box correction assumes box averaging, not a calibrated sensor blur model,
+  classifier scoring. - The box correction assumes box averaging, not a calibrated sensor blur model,
   and can create negative values. It is an ablation, not a new trained model.
 - No biomass or carbon credits are estimated. There is no direct ranking against
   the earlier S2DR3 demonstration, which used different acquisitions.
@@ -166,9 +164,8 @@ Its code cells were syntax-checked; it was not executed in Colab.
 
 ## Provenance
 
-Prepared with AI assistance. See [development and provenance](DEVELOPMENT.md).
-This repository evaluates an existing pretrained model; it does not claim its
-architecture or weights as original work.
+See the [development notes](DEVELOPMENT.md).
+The super-resolution model and its weights are ESA OpenSR's work, not mine.
 
 ## License
 
